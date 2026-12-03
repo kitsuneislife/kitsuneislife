@@ -2,21 +2,33 @@
  "repos": 55,
  "estrelas": 48,
  "linguagens": {
-  "JavaScript": {
-   "bytes": 1791500,
-   "repos": 30
+  "Shell": {
+   "bytes": 379584,
+   "repos": 14
   },
   "Python": {
    "bytes": 1038971,
    "repos": 13
   },
-  "CSS": {
-   "bytes": 562671,
-   "repos": 25
+  "Objective-C": {
+   "bytes": 28092,
+   "repos": 2
+  },
+  "C": {
+   "bytes": 82009,
+   "repos": 2
   },
   "HTML": {
    "bytes": 1361516,
    "repos": 21
+  },
+  "JavaScript": {
+   "bytes": 1791500,
+   "repos": 30
+  },
+  "CSS": {
+   "bytes": 562671,
+   "repos": 25
   },
   "TypeScript": {
    "bytes": 1223572,
@@ -34,10 +46,6 @@
    "bytes": 1033,
    "repos": 1
   },
-  "Shell": {
-   "bytes": 379584,
-   "repos": 14
-  },
   "Dockerfile": {
    "bytes": 3221,
    "repos": 3
@@ -54,10 +62,6 @@
    "bytes": 226519,
    "repos": 2
   },
-  "Objective-C": {
-   "bytes": 28092,
-   "repos": 2
-  },
   "Go": {
    "bytes": 128097,
    "repos": 1
@@ -68,10 +72,6 @@
   },
   "RenderScript": {
    "bytes": 8,
-   "repos": 2
-  },
-  "C": {
-   "bytes": 82009,
    "repos": 2
   },
   "ASL": {
@@ -121,19 +121,19 @@
  },
  "recentes": [
   {
-   "nome": "cooking",
-   "dias": 0
-  },
-  {
-   "nome": "kriup",
-   "dias": 0
-  },
-  {
-   "nome": "monstrora",
-   "dias": 0
+   "nome": "nmx-intel",
+   "dias": 1
   },
   {
    "nome": "kitsuneislife",
+   "dias": 1
+  },
+  {
+   "nome": "cooking",
+   "dias": 1
+  },
+  {
+   "nome": "kriup",
    "dias": 1
   }
  ],
@@ -191,10 +191,10 @@
    "repos": 1
   }
  ],
- "atualizado": "02/12/2026",
+ "atualizado": "03/12/2026",
  "frequencia": {
-  "dias": 368,
-  "presente": 177,
-  "contribuicoes": 6550
+  "dias": 369,
+  "presente": 178,
+  "contribuicoes": 6583
  }
 }
