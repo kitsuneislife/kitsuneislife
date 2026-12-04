@@ -2,25 +2,13 @@
  "repos": 55,
  "estrelas": 48,
  "linguagens": {
-  "Shell": {
-   "bytes": 379584,
-   "repos": 14
+  "HTML": {
+   "bytes": 1361516,
+   "repos": 21
   },
   "Python": {
    "bytes": 1038971,
    "repos": 13
-  },
-  "Objective-C": {
-   "bytes": 28092,
-   "repos": 2
-  },
-  "C": {
-   "bytes": 82009,
-   "repos": 2
-  },
-  "HTML": {
-   "bytes": 1361516,
-   "repos": 21
   },
   "JavaScript": {
    "bytes": 1791500,
@@ -29,6 +17,18 @@
   "CSS": {
    "bytes": 562671,
    "repos": 25
+  },
+  "Shell": {
+   "bytes": 379584,
+   "repos": 14
+  },
+  "Objective-C": {
+   "bytes": 28092,
+   "repos": 2
+  },
+  "C": {
+   "bytes": 82009,
+   "repos": 2
   },
   "TypeScript": {
    "bytes": 1223572,
@@ -121,20 +121,20 @@
  },
  "recentes": [
   {
-   "nome": "nmx-intel",
-   "dias": 1
-  },
-  {
    "nome": "kitsuneislife",
    "dias": 1
   },
   {
+   "nome": "nmx-intel",
+   "dias": 2
+  },
+  {
    "nome": "cooking",
-   "dias": 1
+   "dias": 2
   },
   {
    "nome": "kriup",
-   "dias": 1
+   "dias": 3
   }
  ],
  "ferramentas": [
@@ -191,10 +191,10 @@
    "repos": 1
   }
  ],
- "atualizado": "03/12/2026",
+ "atualizado": "04/12/2026",
  "frequencia": {
-  "dias": 369,
-  "presente": 178,
-  "contribuicoes": 6583
+  "dias": 370,
+  "presente": 179,
+  "contribuicoes": 6601
  }
 }
