@@ -126,15 +126,15 @@
   },
   {
    "nome": "nmx-intel",
-   "dias": 2
+   "dias": 3
   },
   {
    "nome": "cooking",
-   "dias": 2
+   "dias": 3
   },
   {
    "nome": "kriup",
-   "dias": 3
+   "dias": 4
   }
  ],
  "ferramentas": [
@@ -191,10 +191,10 @@
    "repos": 1
   }
  ],
- "atualizado": "04/12/2026",
+ "atualizado": "05/12/2026",
  "frequencia": {
-  "dias": 370,
-  "presente": 179,
-  "contribuicoes": 6601
+  "dias": 371,
+  "presente": 180,
+  "contribuicoes": 6604
  }
 }
