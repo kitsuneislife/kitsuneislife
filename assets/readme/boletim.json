@@ -1,10 +1,42 @@
 {
  "repos": 55,
- "estrelas": 48,
+ "estrelas": 49,
  "linguagens": {
+  "TypeScript": {
+   "bytes": 1223572,
+   "repos": 6
+  },
+  "Svelte": {
+   "bytes": 411884,
+   "repos": 2
+  },
+  "HTML": {
+   "bytes": 1361516,
+   "repos": 21
+  },
+  "CSS": {
+   "bytes": 562671,
+   "repos": 25
+  },
+  "PLpgSQL": {
+   "bytes": 3456,
+   "repos": 1
+  },
+  "JavaScript": {
+   "bytes": 1791500,
+   "repos": 30
+  },
+  "Batchfile": {
+   "bytes": 1033,
+   "repos": 1
+  },
   "Shell": {
    "bytes": 379829,
    "repos": 14
+  },
+  "Dockerfile": {
+   "bytes": 3221,
+   "repos": 3
   },
   "Python": {
    "bytes": 1038971,
@@ -17,38 +49,6 @@
   "C": {
    "bytes": 82009,
    "repos": 2
-  },
-  "HTML": {
-   "bytes": 1361516,
-   "repos": 21
-  },
-  "JavaScript": {
-   "bytes": 1791500,
-   "repos": 30
-  },
-  "CSS": {
-   "bytes": 562671,
-   "repos": 25
-  },
-  "TypeScript": {
-   "bytes": 1223572,
-   "repos": 6
-  },
-  "Svelte": {
-   "bytes": 411884,
-   "repos": 2
-  },
-  "PLpgSQL": {
-   "bytes": 3456,
-   "repos": 1
-  },
-  "Batchfile": {
-   "bytes": 1033,
-   "repos": 1
-  },
-  "Dockerfile": {
-   "bytes": 3221,
-   "repos": 3
   },
   "Dart": {
    "bytes": 1697346,
@@ -121,20 +121,20 @@
  },
  "recentes": [
   {
-   "nome": "nmx-intel",
-   "dias": 0
-  },
-  {
-   "nome": "kitsuneislife",
+   "nome": "kriup",
    "dias": 0
   },
   {
    "nome": "cooking",
-   "dias": 6
+   "dias": 0
   },
   {
-   "nome": "kriup",
-   "dias": 7
+   "nome": "kitsuneislife",
+   "dias": 1
+  },
+  {
+   "nome": "nmx-intel",
+   "dias": 1
   }
  ],
  "ferramentas": [
@@ -163,11 +163,11 @@
    "repos": 5
   },
   {
-   "nome": "React",
+   "nome": "pnpm",
    "repos": 3
   },
   {
-   "nome": "pnpm",
+   "nome": "React",
    "repos": 3
   },
   {
@@ -191,10 +191,10 @@
    "repos": 1
   }
  ],
- "atualizado": "08/12/2026",
+ "atualizado": "10/12/2026",
  "frequencia": {
-  "dias": 367,
-  "presente": 183,
-  "contribuicoes": 6759
+  "dias": 369,
+  "presente": 180,
+  "contribuicoes": 8098
  }
 }
