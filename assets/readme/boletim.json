@@ -122,19 +122,19 @@
  "recentes": [
   {
    "nome": "kitsuneislife",
-   "dias": 1
+   "dias": 0
   },
   {
    "nome": "kriup",
-   "dias": 1
+   "dias": 2
   },
   {
    "nome": "cooking",
-   "dias": 1
+   "dias": 2
   },
   {
    "nome": "nmx-intel",
-   "dias": 2
+   "dias": 3
   }
  ],
  "ferramentas": [
@@ -191,10 +191,10 @@
    "repos": 1
   }
  ],
- "atualizado": "11/12/2026",
+ "atualizado": "12/12/2026",
  "frequencia": {
-  "dias": 370,
-  "presente": 181,
-  "contribuicoes": 8179
+  "dias": 371,
+  "presente": 182,
+  "contribuicoes": 8239
  }
 }
