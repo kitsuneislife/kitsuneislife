@@ -1,18 +1,26 @@
 {
- "repos": 55,
+ "repos": 56,
  "estrelas": 50,
  "linguagens": {
+  "JavaScript": {
+   "bytes": 2506097,
+   "repos": 31
+  },
+  "PowerShell": {
+   "bytes": 139081,
+   "repos": 2
+  },
+  "Python": {
+   "bytes": 1162655,
+   "repos": 14
+  },
+  "Shell": {
+   "bytes": 383801,
+   "repos": 15
+  },
   "HTML": {
    "bytes": 1361516,
    "repos": 21
-  },
-  "Python": {
-   "bytes": 1038971,
-   "repos": 13
-  },
-  "JavaScript": {
-   "bytes": 1791500,
-   "repos": 30
   },
   "CSS": {
    "bytes": 562671,
@@ -33,10 +41,6 @@
   "Batchfile": {
    "bytes": 1033,
    "repos": 1
-  },
-  "Shell": {
-   "bytes": 379829,
-   "repos": 14
   },
   "Dockerfile": {
    "bytes": 3221,
@@ -110,10 +114,6 @@
    "bytes": 357,
    "repos": 1
   },
-  "PowerShell": {
-   "bytes": 168,
-   "repos": 1
-  },
   "Procfile": {
    "bytes": 48,
    "repos": 1
@@ -121,26 +121,26 @@
  },
  "recentes": [
   {
-   "nome": "kitsuneislife",
+   "nome": "starcrumbs",
    "dias": 0
   },
   {
+   "nome": "kitsuneislife",
+   "dias": 1
+  },
+  {
    "nome": "kriup",
-   "dias": 4
+   "dias": 5
   },
   {
    "nome": "cooking",
-   "dias": 4
-  },
-  {
-   "nome": "nmx-intel",
    "dias": 5
   }
  ],
  "ferramentas": [
   {
    "nome": "git",
-   "repos": 52
+   "repos": 53
   },
   {
    "nome": "npm",
@@ -148,7 +148,7 @@
   },
   {
    "nome": "Actions",
-   "repos": 14
+   "repos": 15
   },
   {
    "nome": "Express",
@@ -191,10 +191,10 @@
    "repos": 1
   }
  ],
- "atualizado": "14/12/2026",
+ "atualizado": "15/12/2026",
  "frequencia": {
-  "dias": 366,
-  "presente": 184,
-  "contribuicoes": 8300
+  "dias": 367,
+  "presente": 185,
+  "contribuicoes": 9626
  }
 }
