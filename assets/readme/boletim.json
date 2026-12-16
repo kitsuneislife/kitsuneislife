@@ -130,11 +130,11 @@
   },
   {
    "nome": "kriup",
-   "dias": 6
+   "dias": 7
   },
   {
    "nome": "cooking",
-   "dias": 6
+   "dias": 7
   }
  ],
  "ferramentas": [
@@ -195,6 +195,6 @@
  "frequencia": {
   "dias": 368,
   "presente": 187,
-  "contribuicoes": 9651
+  "contribuicoes": 9654
  }
 }
