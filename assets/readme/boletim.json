@@ -122,19 +122,19 @@
  "recentes": [
   {
    "nome": "kitsuneislife",
-   "dias": 1
+   "dias": 0
   },
   {
    "nome": "starcrumbs",
-   "dias": 6
+   "dias": 7
   },
   {
    "nome": "kriup",
-   "dias": 12
+   "dias": 13
   },
   {
    "nome": "cooking",
-   "dias": 12
+   "dias": 13
   }
  ],
  "ferramentas": [
@@ -191,10 +191,10 @@
    "repos": 1
   }
  ],
- "atualizado": "21/12/2026",
+ "atualizado": "22/12/2026",
  "frequencia": {
-  "dias": 366,
-  "presente": 190,
-  "contribuicoes": 9759
+  "dias": 367,
+  "presente": 191,
+  "contribuicoes": 10344
  }
 }
