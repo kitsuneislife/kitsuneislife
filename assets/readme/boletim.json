@@ -126,15 +126,15 @@
   },
   {
    "nome": "starcrumbs",
-   "dias": 10
+   "dias": 11
   },
   {
    "nome": "kriup",
-   "dias": 16
+   "dias": 17
   },
   {
    "nome": "cooking",
-   "dias": 16
+   "dias": 17
   }
  ],
  "ferramentas": [
@@ -191,10 +191,10 @@
    "repos": 1
   }
  ],
- "atualizado": "25/12/2026",
+ "atualizado": "26/12/2026",
  "frequencia": {
-  "dias": 370,
-  "presente": 194,
-  "contribuicoes": 11746
+  "dias": 371,
+  "presente": 195,
+  "contribuicoes": 12020
  }
 }
