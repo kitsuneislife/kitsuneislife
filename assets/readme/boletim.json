@@ -1,5 +1,5 @@
 {
- "repos": 56,
+ "repos": 57,
  "estrelas": 50,
  "linguagens": {
   "HTML": {
@@ -121,26 +121,26 @@
  },
  "recentes": [
   {
-   "nome": "kitsuneislife",
+   "nome": "chameleon-releases",
    "dias": 0
   },
   {
+   "nome": "kitsuneislife",
+   "dias": 1
+  },
+  {
    "nome": "starcrumbs",
-   "dias": 11
+   "dias": 12
   },
   {
    "nome": "kriup",
-   "dias": 17
-  },
-  {
-   "nome": "cooking",
-   "dias": 17
+   "dias": 18
   }
  ],
  "ferramentas": [
   {
    "nome": "git",
-   "repos": 53
+   "repos": 54
   },
   {
    "nome": "npm",
@@ -191,10 +191,10 @@
    "repos": 1
   }
  ],
- "atualizado": "26/12/2026",
+ "atualizado": "27/12/2026",
  "frequencia": {
-  "dias": 371,
+  "dias": 365,
   "presente": 195,
-  "contribuicoes": 12020
+  "contribuicoes": 12248
  }
 }
