@@ -122,7 +122,7 @@
  "recentes": [
   {
    "nome": "chameleon-releases",
-   "dias": 0
+   "dias": 1
   },
   {
    "nome": "kitsuneislife",
@@ -130,11 +130,11 @@
   },
   {
    "nome": "starcrumbs",
-   "dias": 12
+   "dias": 13
   },
   {
    "nome": "kriup",
-   "dias": 18
+   "dias": 19
   }
  ],
  "ferramentas": [
@@ -191,10 +191,10 @@
    "repos": 1
   }
  ],
- "atualizado": "27/12/2026",
+ "atualizado": "28/12/2026",
  "frequencia": {
-  "dias": 365,
-  "presente": 195,
-  "contribuicoes": 12248
+  "dias": 366,
+  "presente": 196,
+  "contribuicoes": 12384
  }
 }
