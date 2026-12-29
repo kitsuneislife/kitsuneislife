@@ -121,20 +121,20 @@
  },
  "recentes": [
   {
+   "nome": "kitsuneislife",
+   "dias": 0
+  },
+  {
    "nome": "chameleon-releases",
    "dias": 1
   },
   {
-   "nome": "kitsuneislife",
-   "dias": 1
-  },
-  {
    "nome": "starcrumbs",
-   "dias": 13
+   "dias": 14
   },
   {
    "nome": "kriup",
-   "dias": 19
+   "dias": 20
   }
  ],
  "ferramentas": [
@@ -191,10 +191,10 @@
    "repos": 1
   }
  ],
- "atualizado": "28/12/2026",
+ "atualizado": "29/12/2026",
  "frequencia": {
-  "dias": 366,
-  "presente": 196,
-  "contribuicoes": 12384
+  "dias": 367,
+  "presente": 197,
+  "contribuicoes": 12410
  }
 }
