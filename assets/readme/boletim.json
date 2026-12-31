@@ -2,6 +2,14 @@
  "repos": 58,
  "estrelas": 50,
  "linguagens": {
+  "Luau": {
+   "bytes": 1913263,
+   "repos": 1
+  },
+  "Shell": {
+   "bytes": 386421,
+   "repos": 16
+  },
   "HTML": {
    "bytes": 1361516,
    "repos": 21
@@ -21,10 +29,6 @@
   "PowerShell": {
    "bytes": 139081,
    "repos": 2
-  },
-  "Shell": {
-   "bytes": 383801,
-   "repos": 15
   },
   "TypeScript": {
    "bytes": 1223572,
@@ -126,7 +130,7 @@
   },
   {
    "nome": "kitsuneislife",
-   "dias": 1
+   "dias": 0
   },
   {
    "nome": "chameleon-releases",
@@ -134,7 +138,7 @@
   },
   {
    "nome": "starcrumbs",
-   "dias": 15
+   "dias": 16
   }
  ],
  "ferramentas": [
@@ -191,10 +195,10 @@
    "repos": 1
   }
  ],
- "atualizado": "30/12/2026",
+ "atualizado": "31/12/2026",
  "frequencia": {
-  "dias": 368,
-  "presente": 198,
-  "contribuicoes": 12572
+  "dias": 369,
+  "presente": 199,
+  "contribuicoes": 12859
  }
 }
