@@ -1,6 +1,6 @@
 {
- "repos": 58,
- "estrelas": 50,
+ "repos": 59,
+ "estrelas": 49,
  "linguagens": {
   "HTML": {
    "bytes": 1361516,
@@ -125,26 +125,26 @@
  },
  "recentes": [
   {
+   "nome": "inari-releases",
+   "dias": 0
+  },
+  {
    "nome": "kitsuneislife",
-   "dias": 1
+   "dias": 0
   },
   {
    "nome": "kyubi",
-   "dias": 1
+   "dias": 2
   },
   {
    "nome": "chameleon-releases",
-   "dias": 4
-  },
-  {
-   "nome": "starcrumbs",
-   "dias": 17
+   "dias": 5
   }
  ],
  "ferramentas": [
   {
    "nome": "git",
-   "repos": 55
+   "repos": 56
   },
   {
    "nome": "npm",
@@ -195,10 +195,10 @@
    "repos": 1
   }
  ],
- "atualizado": "01/01/2027",
+ "atualizado": "02/01/2027",
  "frequencia": {
-  "dias": 370,
-  "presente": 200,
-  "contribuicoes": 12866
+  "dias": 371,
+  "presente": 201,
+  "contribuicoes": 12896
  }
 }
